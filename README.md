@@ -181,6 +181,7 @@ Resources for API providers and consumers of webhooks.
 - [ngrok](https://ngrok.com/) - Secure tunnels to localhost
 - [Open Webhook](https://openwebhook.io/) - Store webhooks and receive on localhost
 - [Postman](https://learning.postman.com/docs/integrations/webhooks/) - Configure custom webhooks in Postman
+- [PinusX Webhooks](https://tools.pinusx.com/webhooks) - Free webhook testing with instant URLs, real-time inspection, and JSON formatting
 - [Reliable Webhook](https://www.reliablewebhook.com/) - VS Code extension & relay app to help develop webhooks
 - [RequestBin](http://requestb.in/) - RequestBin gives you a temporary URL that will collect and inspect requests made to it.
 - [REST Hooks](http://resthooks.org/) - A collection of patterns that treat webhooks like subscriptions
